@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Metadata -->
+    <title>Trainers, Consultancy & Workshops | Apollo AI Technologies (MIT Kothrud)</title>
+    <meta name="description" content="Apollo AI Technologies conducts premium hands-on workshops in Python Programming, Data Science, and Generative AI at MIT EDU Kothrud and online. Explore our consultancy services.">
+    <meta name="keywords" content="Apollo AI Technologies, Python Workshops, Generative AI workshops, MIT Kothrud workshops, AI Consultancy, Data Engineering, Prompt Engineering, Learn Python">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Trainers, Consultancy & Workshops | Apollo AI Technologies">
+    <meta property="og:description" content="Accelerate your career with elite hands-on workshops at MIT EDU Kothrud, custom AI consultancy, and training modules. Master Python & Generative AI.">
+    <meta property="og:url" content="https://quantbots.co/">
+    <meta property="og:site_name" content="Apollo AI">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Trainers, Consultancy & Workshops | Apollo AI Technologies">
+    <meta name="twitter:description" content="Master Python and Generative AI applications with hands-on labs hosted at MIT EDU Kothrud. Flat pricing ₹4,200/-.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://aylence.com/wp-content/uploads/2025/10/cropped-ay-transparent-profile-1-32x32.png" sizes="32x32">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome 6 Icon CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom Design CSS served via FastAPI url_for static route -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION HEADER
+         ========================================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar" id="main-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#" id="brand-logo">
+                <i class="fa-solid fa-circle-nodes text-accent-mint animate-pulse"></i>
+                Apollo AI<span>.</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation" id="navbar-menu-toggle">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" id="nav-link-home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#why-us" id="nav-link-about">Why Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#workshops" id="nav-link-workshops">Workshops</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sandbox" id="nav-link-sandbox">Interactive Sandbox</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faqs" id="nav-link-faqs">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" id="nav-link-contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="ms-lg-3 mt-3 mt-lg-0">
+                    <button class="btn btn-glow-primary px-4 py-2" data-bs-toggle="modal" data-bs-target="#registerModal" id="nav-cta-register">
+                        Register Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+         HERO SECTION WITH COUNTDOWN
+         ========================================== -->
+    <header class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <div class="hero-tag" id="hero-tag-badge">
+                        <i class="fa-solid fa-award"></i> Trainers &bull; Consultancy &bull; Workshops
+                    </div>
+                    <h1 class="display-4 text-gradient mb-3" id="hero-main-title">
+                        Master Technical AI Solutions with <span class="text-accent-mint">Apollo AI Technologies</span>
+                    </h1>
+                    <p class="fs-5 mb-4" id="hero-sub-text">
+                        Advance your technical expertise. Connect with industry consultants, participate in intensive certified workshops hosted at <strong class="text-white">MIT EDU Kothrud (Pune)</strong>, and configure enterprise-ready <strong class="text-white">Python</strong> &amp; <strong class="text-white">Generative AI</strong> pipelines.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3" id="hero-cta-actions">
+                        <a href="#workshops" class="btn btn-glow-primary btn-lg" id="hero-cta-workshops">
+                            Explore Workshops <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                        <a href="#sandbox" class="btn btn-glass-secondary btn-lg" id="hero-cta-terminal">
+                            Try Live Sandbox
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-5">
+                    <div class="glass-card p-4 position-relative" id="hero-promo-card">
+                        <span class="workshop-badge" id="hero-batch-badge">Next Batch</span>
+                        <h3 class="h5 mb-3" id="hero-promo-title"><i class="fa-solid fa-calendar-days text-accent-mint me-2"></i>Upcoming Masterclasses</h3>
+                        <p class="small text-muted mb-4">Register to reserve your certified physical seats inside the MIT EDU Kothrud campus rooms. Space is limited to 45 seats.</p>
+                        
+                        <div class="countdown-container" id="live-cohort-countdown">
+                            <div class="countdown-box">
+                                <span class="countdown-val" id="countdown-days">04</span>
+                                <span class="countdown-lbl">Days</span>
+                            </div>
+                            <div class="countdown-box">
+                                <span class="countdown-val" id="countdown-hours">11</span>
+                                <span class="countdown-lbl">Hrs</span>
+                            </div>
+                            <div class="countdown-box">
+                                <span class="countdown-val" id="countdown-mins">42</span>
+                                <span class="countdown-lbl">Mins</span>
+                            </div>
+                            <div class="countdown-box">
+                                <span class="countdown-val" id="countdown-secs">19</span>
+                                <span class="countdown-lbl">Secs</span>
+                            </div>
+                        </div>
+                        
+                        <hr class="my-4 rgba-white-1">
+                        
+                        <ul class="list-unstyled mb-0" id="hero-promo-bullet-list">
+                            <li class="d-flex align-items-center mb-3 text-lavender small">
+                                <i class="fa-solid fa-circle-check text-accent-mint me-3"></i>
+                                <span>Physical sessions at MIT EDU Kothrud (Pune)</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-3 text-lavender small">
+                                <i class="fa-solid fa-circle-check text-accent-mint me-3"></i>
+                                <span>Co-certified course credentials &amp; study packs</span>
+                            </li>
+                            <li class="d-flex align-items-center text-lavender small">
+                                <i class="fa-solid fa-circle-check text-accent-mint me-3"></i>
+                                <span>Postgres-connected real-time database labs</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         PLATFORM STATISTICS
+         ========================================== -->
+    <section class="py-5" id="stats">
+        <div class="container">
+            <div class="glass-card py-4" id="stats-bar-card">
+                <div class="row g-4 text-center">
+                    <div class="col-6 col-md-3">
+                        <div class="stat-card" id="stat-students">
+                            <div class="stat-num" id="stat-num-students">15,000+</div>
+                            <div class="stat-desc">Engineers Trained</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-card" id="stat-workshops">
+                            <div class="stat-num" id="stat-num-workshops">120+</div>
+                            <div class="stat-desc">Corporate Classes</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-card" id="stat-rating">
+                            <div class="stat-num" id="stat-num-rating">4.8/5</div>
+                            <div class="stat-desc">Client Rating</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-card" id="stat-alumni">
+                            <div class="stat-num" id="stat-num-alumni">100%</div>
+                            <div class="stat-desc">Postgres Bound Labs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         WHY US SECTION (PILLARS)
+         ========================================== -->
+    <section class="py-5" id="why-us">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h1 text-gradient" id="why-us-title">The Apollo Experience</h2>
+                <p class="text-muted max-width-600 mx-auto" id="why-us-subtitle">
+                    Accelerating technical skills and enterprise architectures through custom training and custom AI consulting.
+                </p>
+            </div>
+            
+            <div class="row g-4" id="pillars-container-grid">
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card p-4 h-100" id="pillar-card-experts">
+                        <div class="feature-icon-wrapper" id="pillar-icon-experts">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h3 class="h5 mb-3" id="pillar-title-experts">Expert Trainers</h3>
+                        <p class="small mb-0" id="pillar-desc-experts">
+                            No generic instruction. Work alongside professional developers, senior AI architects, and tech leads practicing industry standards.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card p-4 h-100" id="pillar-card-campus">
+                        <div class="feature-icon-wrapper" id="pillar-icon-campus">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <h3 class="h5 mb-3" id="pillar-title-campus">MIT EDU Kothrud</h3>
+                        <p class="small mb-0" id="pillar-desc-campus">
+                            Enjoy physically hosted classroom experiences inside the premium seminar rooms of MIT WPU campus in Kothrud, Pune.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card p-4 h-100" id="pillar-card-consult">
+                        <div class="feature-icon-wrapper" id="pillar-icon-consult">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h3 class="h5 mb-3" id="pillar-title-consult">AI Consultancy</h3>
+                        <p class="small mb-0" id="pillar-desc-consult">
+                            Bespoke enterprise design. We assist organizations in building customized prompt structures, LLM pipelines, and automated processes.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card p-4 h-100" id="pillar-card-practical">
+                        <div class="feature-icon-wrapper" id="pillar-icon-practical">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="h5 mb-3" id="pillar-title-practical">Hands-On Workshops</h3>
+                        <p class="small mb-0" id="pillar-desc-practical">
+                            Direct execution. Code Postgres query integrations, build custom RAG pipelines, and deploy live scripts on server nodes in each lab session.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         WORKSHOPS DIRECTORY (WITH TABS)
+         ========================================== -->
+    <section class="py-5" id="workshops">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h1 text-gradient" id="workshops-main-header">Apollo AI Workshops</h2>
+                <p class="text-muted max-width-600 mx-auto" id="workshops-sub-header">
+                    Accelerate your capabilities. Reserve a seat for certified technology training at MIT Kothrud.
+                </p>
+            </div>
+            
+            <!-- Dynamic Tab Filters -->
+            <div class="tab-filter-container" id="workshop-tab-filters">
+                <button class="filter-btn active" id="filter-all" onclick="filterWorkshops('all')">All Masterclasses</button>
+                <button class="filter-btn" id="filter-python" onclick="filterWorkshops('python')">Python &amp; Data</button>
+                <button class="filter-btn" id="filter-ai" onclick="filterWorkshops('ai')">Generative AI &amp; Agents</button>
+                <button class="filter-btn" id="filter-business" onclick="filterWorkshops('business')">Consulting &amp; Strategy</button>
+            </div>
+            
+            <!-- Workshops Card Grid -->
+            <div class="row g-4" id="workshops-cards-row">
+                
+                <!-- Workshop Card 1: Python -->
+                <div class="col-md-6 col-lg-4 workshop-card-item" data-category="python" id="workshop-python">
+                    <div class="glass-card workshop-card position-relative">
+                        <span class="workshop-badge">Co-Certified</span>
+                        <div class="workshop-banner-placeholder">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <div class="workshop-body">
+                            <div class="workshop-meta">
+                                <span><i class="fa-solid fa-clock"></i> 2 Days</span>
+                                <span><i class="fa-solid fa-building-columns"></i> MIT EDU Kothrud</span>
+                            </div>
+                            <h3 class="h5 workshop-title">Python Data Engineering &amp; Postgres Integration</h3>
+                            <p class="small text-muted flex-grow-1">Learn to write efficient Python OOP code. Connect Python scripts with PostgreSQL databases and query structured datasets cleanly.</p>
+                            
+                            <ul class="workshop-bullets">
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Python OOP Syntax &amp; Core Structures</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Pandas &amp; Numpy Data Pipelines</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>PostgreSQL DB (Psycopg2) Bindings</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>3 Portfolio Projects on GitHub</span></li>
+                            </ul>
+                            
+                            <div class="workshop-price-section">
+                                <div class="workshop-price">&#8377;4,200/- <span>&#8377;9,999/-</span></div>
+                                <button class="btn btn-glow-primary btn-sm" onclick="openRegistrationModal('Python Data Engineering')" id="btn-register-python">Book Slot</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Workshop Card 2: Generative AI -->
+                <div class="col-md-6 col-lg-4 workshop-card-item" data-category="ai" id="workshop-genai">
+                    <div class="glass-card workshop-card position-relative">
+                        <span class="workshop-badge">Campus &amp; Online</span>
+                        <div class="workshop-banner-placeholder">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div class="workshop-body">
+                            <div class="workshop-meta">
+                                <span><i class="fa-solid fa-clock"></i> 2 Days</span>
+                                <span><i class="fa-solid fa-building-columns"></i> MIT EDU Kothrud</span>
+                            </div>
+                            <h3 class="h5 workshop-title">Generative AI &amp; LLM Application Design</h3>
+                            <p class="small text-muted flex-grow-1">Configure advanced RAG pipelines. Integrate vector embeddings databases, write complex prompts, and construct autonomous AI agents.</p>
+                            
+                            <ul class="workshop-bullets">
+                                <li><i class="fa-solid fa-circle-play"></i> <span>System Prompt Engineering Models</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Retrieval-Augmented Gen (RAG)</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>OpenAI API &amp; LangChain Deployments</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Multi-Agent Task Loop Designs</span></li>
+                            </ul>
+                            
+                            <div class="workshop-price-section">
+                                <div class="workshop-price">&#8377;4,200/- <span>&#8377;12,999/-</span></div>
+                                <button class="btn btn-glow-primary btn-sm" onclick="openRegistrationModal('Generative AI Masterclass')" id="btn-register-genai">Book Slot</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Workshop Card 3: Business Automation -->
+                <div class="col-md-6 col-lg-4 workshop-card-item" data-category="business" id="workshop-marketing">
+                    <div class="glass-card workshop-card position-relative">
+                        <span class="workshop-badge">Certified</span>
+                        <div class="workshop-banner-placeholder">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <div class="workshop-body">
+                            <div class="workshop-meta">
+                                <span><i class="fa-solid fa-clock"></i> 1 Day</span>
+                                <span><i class="fa-solid fa-building-columns"></i> MIT EDU Kothrud</span>
+                            </div>
+                            <h3 class="h5 workshop-title">Bespoke AI Consultancy Audit &amp; Process Automation</h3>
+                            <p class="small text-muted flex-grow-1">Empower businesses using modern automation hacks, custom prompt structures, and automated social media campaign strategies.</p>
+                            
+                            <ul class="workshop-bullets">
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Enterprise AI Readiness Diagnostic</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Process Automation Loops (Make/Zapier)</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Custom Chatbot integration metrics</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Initial Consultancy Blueprint Audit</span></li>
+                            </ul>
+                            
+                            <div class="workshop-price-section">
+                                <div class="workshop-price">&#8377;4,200/- <span>&#8377;8,999/-</span></div>
+                                <button class="btn btn-glow-primary btn-sm" onclick="openRegistrationModal('Consultancy Audit')" id="btn-register-business">Book Slot</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         INTERACTIVE CODE SANDBOX SECTION
+         ========================================== -->
+    <section class="py-5" id="sandbox">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <div class="hero-tag" id="sandbox-badge"><i class="fa-solid fa-circle-nodes"></i> Try Live Playground</div>
+                    <h2 class="h1 text-gradient mb-3" id="sandbox-main-title">Experience the Immersive Learning Model.</h2>
+                    <p class="text-lavender mb-4" id="sandbox-desc">
+                        Our workshops aren't generic presentations. Every concept is accompanied by immediate live coding and execution testing. 
+                    </p>
+                    <p class="text-muted small mb-4" id="sandbox-instructions">
+                        <strong class="text-white">How to test:</strong> Select a script on the terminal sidebar (e.g., Python Data Analysis or GenAI RAG Chain), review the source code in the IDE editor window, and click <span class="text-accent-mint">"Run Script"</span> to experience real-time execution in our console sandbox!
+                    </p>
+                    <div class="d-flex align-items-center gap-3" id="sandbox-extra-features">
+                        <div class="text-center p-3 glass-card flex-fill">
+                            <i class="fa-solid fa-bolt text-accent-mint mb-2 fs-4"></i>
+                            <div class="small text-white fw-bold">Instant Compilation</div>
+                        </div>
+                        <div class="text-center p-3 glass-card flex-fill">
+                            <i class="fa-solid fa-code-compare text-accent-mint mb-2 fs-4"></i>
+                            <div class="small text-white fw-bold">Step-by-step Reasoning</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7">
+                    <!-- Advanced Visual IDE Shell -->
+                    <div class="glass-card terminal-sandbox" id="ide-terminal-container">
+                        
+                        <!-- Header bar -->
+                        <div class="terminal-header" id="ide-header">
+                            <div class="terminal-dots">
+                                <span class="terminal-dot close"></span>
+                                <span class="terminal-dot minimize"></span>
+                                <span class="terminal-dot maximize"></span>
+                            </div>
+                            <span class="terminal-title" id="terminal-filename-header">apollo_playground.py</span>
+                            <span class="badge bg-success-subtle text-success small" id="terminal-status-indicator">Connected</span>
+                        </div>
+                        
+                        <!-- Layout grids -->
+                        <div class="terminal-layout" id="ide-body-layout">
+                            
+                            <!-- Sidebar directory files -->
+                            <div class="terminal-sidebar" id="ide-sidebar">
+                                <span class="sidebar-title">Available Labs</span>
+                                <div class="sandbox-tabs" id="ide-lab-tabs">
+                                    <button class="sandbox-tab active" id="tab-python-script" onclick="selectSandboxTab('python')">
+                                        <i class="fa-brands fa-python"></i> 1_data_analytics.py
+                                    </button>
+                                    <button class="sandbox-tab" id="tab-genai-agent" onclick="selectSandboxTab('genai')">
+                                        <i class="fa-solid fa-robot"></i> 2_llm_rag_chain.py
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <!-- Main console view -->
+                            <div class="terminal-main" id="ide-main-panel">
+                                <!-- Code Editor view -->
+                                <div class="code-container" id="ide-editor-container">
+                                    <pre class="code-editor" id="code-content-window">
+<span class="code-comment"># 1_data_analytics.py - Analyze cohort data</span>
+<span class="code-keyword">import</span> pandas <span class="code-keyword">as</span> pd
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+
+data = {
+    <span class="code-string">"cohort"</span>: [<span class="code-string">"MIT Kothrud"</span>, <span class="code-string">"Corporate"</span>, <span class="code-string">"Online"</span>],
+    <span class="code-string">"learners"</span>: [420, 310, 1250],
+    <span class="code-string">"labs_done"</span>: [12, 12, 8]
+}
+df = pd.DataFrame(data)
+df[<span class="code-string">"total_submissions"</span>] = df[<span class="code-string">"learners"</span>] * df[<span class="code-string">"labs_done"</span>]
+
+<span class="code-func">print</span>(<span class="code-string">"--- Apollo AI Cohort Analysis ---"</span>)
+<span class="code-func">print</span>(df.to_string(index=<span class="code-keyword">False</span>))
+                                    </pre>
+                                </div>
+                                
+                                <!-- Control panel bar -->
+                                <div class="terminal-controls" id="ide-controls-bar">
+                                    <span class="terminal-hint" id="ide-hints"><i class="fa-solid fa-terminal me-1"></i> Interactive Console</span>
+                                    <div class="d-flex gap-2">
+                                        <button class="btn btn-sm btn-outline-secondary text-white" id="btn-clear-console" onclick="clearConsole()">Clear</button>
+                                        <button class="btn btn-sm btn-glow-primary py-1 px-3" id="btn-run-code" onclick="runSandboxCode()">Run Script <i class="fa-solid fa-play ms-1"></i></button>
+                                    </div>
+                                </div>
+                                
+                                <!-- Output console terminal -->
+                                <div class="console-container" id="ide-console-container">
+                                    <div class="console-line system" id="console-welcome">Apollo Node Playground initialized. Ready to compile.</div>
+                                    <div id="console-output"></div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FAQ SECTION
+         ========================================== -->
+    <section class="py-5" id="faqs">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h1 text-gradient" id="faqs-title">Frequently Asked Questions</h2>
+                <p class="text-muted max-width-600 mx-auto" id="faqs-subtitle">
+                    Clear answers to questions regarding our learning formats, credentials, and curriculum.
+                </p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion faq-accordion" id="accordionFAQs">
+                        
+                        <!-- FAQ item 1 -->
+                        <div class="accordion-item" id="faq-item-1">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne" id="faq-btn-1">
+                                    What is Apollo AI Technologies?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionFAQs">
+                                <div class="accordion-body" id="faq-content-1">
+                                    Apollo AI Technologies is a premium experiential training and technology consulting firm. We provide organizations and individual engineers with certified workshop paths and expert consultancy systems. Our hands-on training sessions are physically hosted in premium classrooms inside the beautiful campus of MIT EDU Kothrud, Pune.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ item 2 -->
+                        <div class="accordion-item" id="faq-item-2">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo" id="faq-btn-2">
+                                    Who can attend Apollo Workshops?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionFAQs">
+                                <div class="accordion-body" id="faq-content-2">
+                                    Anyone with a curiosity to learn and grow. Whether you're an engineering student, recent graduate, developer, working professional, or team leader looking to integrate AI into your workflows, our workshops deliver deep value.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ item 3 -->
+                        <div class="accordion-item" id="faq-item-3">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree" id="faq-btn-3">
+                                    What makes Apollo AI different from other learning platforms?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionFAQs">
+                                <div class="accordion-body" id="faq-content-3">
+                                    Unlike traditional online slide-based courses, Apollo focuses on live execution. In every session, you will connect to real PostgreSQL databases, write prompts for live LLMs, compile code directly, and build functional Git portfolios, guided by professional tech mentors.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ item 4 -->
+                        <div class="accordion-item" id="faq-item-4">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour" id="faq-btn-4">
+                                    Are the workshops conducted Online or Offline?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionFAQs">
+                                <div class="accordion-body" id="faq-content-4">
+                                    We provide both formats. Physical masterclasses are hosted in the premium seminar rooms of MIT EDU Kothrud, Pune. We also offer interactive live-streaming hybrid options so you can participate virtually from anywhere.
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION & FORM
+         ========================================== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="glass-card p-5" id="contact-wrapper-card">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <h2 class="h1 text-gradient mb-3" id="contact-title">Let's Connect</h2>
+                        <p class="text-muted mb-5" id="contact-sub">Have custom requirements for your university student body, corporate team training, or bespoke AI consultancy? Let us know, and our training lead will structure a program for you.</p>
+                        
+                        <ul class="contact-info-list" id="contact-info-list-group">
+                            <li class="contact-info-item" id="contact-info-email">
+                                <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <div class="small text-white fw-bold">General Support</div>
+                                    <a href="mailto:contact@apolloit.co" class="text-muted small text-decoration-none">contact@apolloit.co</a>
+                                </div>
+                            </li>
+                            <li class="contact-info-item" id="contact-info-entity">
+                                <div class="contact-info-icon"><i class="fa-solid fa-briefcase"></i></div>
+                                <div>
+                                    <div class="small text-white fw-bold">Corporate Entity</div>
+                                    <span class="text-muted small">Apollo AI Technologies</span>
+                                </div>
+                            </li>
+                            <li class="contact-info-item" id="contact-info-hours">
+                                <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <div class="small text-white fw-bold">Inquiry Hours</div>
+                                    <span class="text-muted small">Monday - Saturday (10:00 AM - 7:00 PM)</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-lg-7">
+                        <form id="contact-form" onsubmit="handleContactSubmit(event)" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contact-name" class="form-label text-white small fw-bold">Your Name</label>
+                                    <input type="text" class="form-control" id="contact-name" placeholder="John Doe" required autocomplete="name">
+                                    <div class="invalid-feedback" id="invalid-feedback-name">Please enter your name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contact-email" class="form-label text-white small fw-bold">Email Address</label>
+                                    <input type="email" class="form-control" id="contact-email" placeholder="john@example.com" required autocomplete="email">
+                                    <div class="invalid-feedback" id="invalid-feedback-email">Please provide a valid email.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contact-subject" class="form-label text-white small fw-bold">Inquiry Subject</label>
+                                    <input type="text" class="form-control" id="contact-subject" placeholder="e.g. Corporate Team Training Packages" required>
+                                    <div class="invalid-feedback" id="invalid-feedback-subject">Please provide a subject.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contact-message" class="form-label text-white small fw-bold">Message Details</label>
+                                    <textarea class="form-control" id="contact-message" rows="4" placeholder="How can our consultants or trainers help you..." required></textarea>
+                                    <div class="invalid-feedback" id="invalid-feedback-message">Please write your inquiry details.</div>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-glow-primary w-100" id="contact-submit">
+                                        Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="custom-footer" id="main-footer">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-md-4">
+                    <a class="navbar-brand mb-3" href="#" id="footer-logo">
+                        <i class="fa-solid fa-circle-nodes text-accent-mint"></i>
+                        Apollo AI<span>.</span>
+                    </a>
+                    <p class="small text-muted mt-2" id="footer-desc">
+                        Empowering builders and enterprises through certified technical workshops, expert-led training camps, and dynamic AI consulting.
+                    </p>
+                    <div class="mt-4" id="footer-social-wrapper">
+                        <a href="#" class="footer-social-link" id="social-link-instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="footer-social-link" id="social-link-facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="footer-social-link" id="social-link-linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-6 col-md-2">
+                    <h4 class="h6 text-white mb-3" id="footer-hdr-links">Quick Links</h4>
+                    <ul class="footer-links" id="footer-list-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#why-us">About Us</a></li>
+                        <li><a href="#workshops">Workshops</a></li>
+                        <li><a href="#sandbox">Terminal Sandbox</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-6 col-md-2">
+                    <h4 class="h6 text-white mb-3" id="footer-hdr-policies">Policies</h4>
+                    <ul class="footer-links" id="footer-list-policies">
+                        <li><a href="#" onclick="return alert('Demo Policy Link')">Privacy Policy</a></li>
+                        <li><a href="#" onclick="return alert('Demo Policy Link')">Disclaimer Policy</a></li>
+                        <li><a href="#" onclick="return alert('Demo Policy Link')">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h4 class="h6 text-white mb-3" id="footer-hdr-newsletter">Stay Updated</h4>
+                    <p class="small text-muted mb-3" id="footer-newsletter-text">Subscribe to receive announcements on new coding camps, free hackathons, and cohort schedules.</p>
+                    <form class="d-flex gap-2" id="footer-newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!')">
+                        <input type="email" class="form-control form-control-sm py-2" placeholder="Your email..." required id="footer-newsletter-input">
+                        <button class="btn btn-glow-primary btn-sm px-3" type="submit" id="footer-newsletter-submit">Join</button>
+                    </form>
+                </div>
+            </div>
+            
+            <hr class="rgba-white-1 my-4">
+            
+            <div class="d-flex flex-wrap justify-content-between align-items-center small text-muted" id="footer-copy-wrapper">
+                <span id="footer-copyright">&copy; 2026 Apollo AI Technologies. All rights reserved.</span>
+                <span id="footer-parent-org">MIT EDU Kothrud Training Partner</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         FULLY FUNCTIONAL PERSISTENT AI CHATBOT
+         ========================================== -->
+    <div id="aylence-chatbot-wrapper">
+        <!-- Pulse ring toggle button -->
+        <button class="chat-toggle-btn" id="chatbot-toggle" aria-label="Open AI Assistant" onclick="toggleChatbot()">
+            <i class="fa-solid fa-comment" id="chatbot-icon-open"></i>
+            <i class="fa-solid fa-xmark d-none" id="chatbot-icon-close"></i>
+            <span class="pulse-ring-out"></span>
+        </button>
+        
+        <!-- Expanded chat panel -->
+        <div class="chat-popup" id="chatbot-popup">
+            
+            <!-- Panel Header -->
+            <div class="chat-popup-header" id="chatbot-header">
+                <div class="chat-bot-info">
+                    <div class="bot-avatar" id="chatbot-avatar-element">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div>
+                        <div class="bot-name">Apollo AI</div>
+                        <div class="bot-status">Active Support</div>
+                    </div>
+                </div>
+                <button class="chat-close-btn" id="chatbot-close" onclick="toggleChatbot()" aria-label="Close Chat">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <!-- Message board -->
+            <div class="chat-messages" id="chatbot-messages-box">
+                <!-- Welcome messages injected by Javascript -->
+            </div>
+            
+            <!-- Quick horizontal options -->
+            <div class="chat-quick-replies" id="chatbot-quick-replies">
+                <button class="quick-reply-btn" id="chat-suggest-python" onclick="sendQuickReply('Python Workshop Details')">Python Course</button>
+                <button class="quick-reply-btn" id="chat-suggest-ai" onclick="sendQuickReply('Generative AI Workshop Details')">GenAI Course</button>
+                <button class="quick-reply-btn" id="chat-suggest-mit" onclick="sendQuickReply('MIT Kothrud Venue Details')">MIT Kothrud</button>
+                <button class="quick-reply-btn" id="chat-suggest-callback" onclick="sendQuickReply('Request a Callback')">Register Callback</button>
+            </div>
+            
+            <!-- Input text form -->
+            <form class="chat-input-form" id="chatbot-form" onsubmit="handleChatSubmit(event)">
+                <div class="chat-input-group">
+                    <input type="text" class="chat-input-field" id="chatbot-input" placeholder="Ask me anything about workshops..." maxlength="300" required autocomplete="off">
+                    <button type="submit" class="chat-send-btn" id="chatbot-send" aria-label="Send Message">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         REGISTRATION MODAL
+         ========================================== -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="registerModalLabel">Register for Masterclass</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" id="modal-close-btn-header"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="modal-registration-form" onsubmit="handleModalRegister(event)" novalidate>
+                        <div class="mb-3">
+                            <label for="modal-selected-course" class="form-label small fw-bold">Selected Program</label>
+                            <select class="form-select form-control" id="modal-selected-course" required>
+                                <option value="Python Data Engineering">Python Data Engineering &amp; Postgres (&#8377;4,200/-)</option>
+                                <option value="Generative AI Masterclass" selected>Generative AI &amp; LLM Application Design (&#8377;4,200/-)</option>
+                                <option value="Consultancy Audit">Bespoke AI Consultancy Audit Blueprint (&#8377;4,200/-)</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="modal-register-name" class="form-label small fw-bold">Full Name</label>
+                            <input type="text" class="form-control" id="modal-register-name" placeholder="John Doe" required autocomplete="name">
+                            <div class="invalid-feedback">Please enter your full name.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="modal-register-email" class="form-label small fw-bold">Email Address</label>
+                            <input type="email" class="form-control" id="modal-register-email" placeholder="john@example.com" required autocomplete="email">
+                            <div class="invalid-feedback">Please provide a valid email.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="modal-register-phone" class="form-label small fw-bold">WhatsApp Contact Number</label>
+                            <input type="tel" class="form-control" id="modal-register-phone" placeholder="9876543210" required autocomplete="tel">
+                            <div class="invalid-feedback">Please enter a valid phone number.</div>
+                        </div>
+                        <button type="submit" class="btn btn-glow-primary w-100 mt-3" id="modal-register-submit">
+                            Confirm Registration <i class="fa-solid fa-circle-check ms-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         SUCCESS TOAST / MODAL WINDOW
+         ========================================== -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center p-4">
+                <div class="modal-body">
+                    <div class="text-accent-mint mb-4" id="success-icon-wrapper" style="font-size: 4rem;">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <h3 class="h4 text-white mb-2" id="success-modal-title">Registration Successful!</h3>
+                    <p class="text-muted small mb-4" id="success-modal-body">Thank you for registering with Apollo AI Technologies. A confirmation link, syllabus prep-kit, and receipt have been dispatched to your email address. Our cohort manager will get in touch on WhatsApp shortly.</p>
+                    <button type="button" class="btn btn-glow-primary px-5" data-bs-dismiss="modal" id="success-modal-done-btn">Got it</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS (Includes Popper) CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom Application Javascript served via FastAPI url_for static route -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

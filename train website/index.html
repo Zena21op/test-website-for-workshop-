@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Metadata -->
+    <title>Workshops in Python & Generative AI | Aylence Experiential Learning</title>
+    <meta name="description" content="Aylence conducts professional hands-on workshops in Python Programming, Data Science, and Generative AI at IIT campuses and online. Join and learn practical, career-ready skills from industry experts.">
+    <meta name="keywords" content="Aylence, Python Workshops, Generative AI workshops, IIT Workshops, Edunautic, Data Science, Prompt Engineering, Learn Python, AI Agents">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Workshops in Python & Generative AI | Aylence">
+    <meta property="og:description" content="Empower your career with professional experiential learning workshops led by IIT/IIM alumni and industry specialists. Explore our intensive Python and Generative AI programs.">
+    <meta property="og:url" content="https://aylence.com/">
+    <meta property="og:site_name" content="Aylence">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Workshops in Python & Generative AI | Aylence">
+    <meta name="twitter:description" content="Master Python and Generative AI applications with hands-on, live project workshops. Get certified by top campus clubs.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://aylence.com/wp-content/uploads/2025/10/cropped-ay-transparent-profile-1-32x32.png" sizes="32x32">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome 6 Icon CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom Design CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION HEADER
+         ========================================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar" id="main-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#" id="brand-logo">
+                <i class="fa-solid fa-graduation-cap text-accent-mint"></i>
+                Aylence<span>.</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation" id="navbar-menu-toggle">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" id="nav-link-home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#why-us" id="nav-link-about">Why Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#workshops" id="nav-link-workshops">Workshops</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sandbox" id="nav-link-sandbox">Interactive Sandbox</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faqs" id="nav-link-faqs">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" id="nav-link-contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="ms-lg-3 mt-3 mt-lg-0">
+                    <button class="btn btn-glow-primary px-4 py-2" data-bs-toggle="modal" data-bs-target="#registerModal" id="nav-cta-register">
+                        Register Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+         HERO SECTION WITH COUNTDOWN
+         ========================================== -->
+    <header class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <div class="hero-tag" id="hero-tag-badge">
+                        <i class="fa-solid fa-sparkles"></i> High-Fidelity Experiential Programs
+                    </div>
+                    <h1 class="display-4 text-gradient mb-3" id="hero-main-title">
+                        Empowering Learners Through <span class="text-accent-mint">Hands-On Workshops</span> & AI Tools.
+                    </h1>
+                    <p class="fs-5 mb-4" id="hero-sub-text">
+                        Bridge the gap between traditional classrooms and real-world technology. Attend live interactive masterclasses in <strong class="text-white">Python</strong>, <strong class="text-white">Generative AI</strong>, and digital building, curated by industry experts, founders, and IIT alumni.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3" id="hero-cta-actions">
+                        <a href="#workshops" class="btn btn-glow-primary btn-lg" id="hero-cta-workshops">
+                            Explore Workshops <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                        <a href="#sandbox" class="btn btn-glass-secondary btn-lg" id="hero-cta-terminal">
+                            Try Interactive Terminal
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-5">
+                    <div class="glass-card p-4 position-relative" id="hero-promo-card">
+                        <span class="workshop-badge" id="hero-batch-badge">Next Cohort</span>
+                        <h3 class="h5 mb-3" id="hero-promo-title"><i class="fa-solid fa-calendar-days text-accent-mint me-2"></i>Upcoming Masterclasses</h3>
+                        <p class="small text-muted mb-4">Secure your seat for the certified workshops at IIT campuses and live streaming classes. Seats are filling fast.</p>
+                        
+                        <div class="countdown-container" id="live-cohort-countdown">
+                            <div class="countdown-box">
+                                <span class="countdown-val" id="countdown-days">04</span>
+                                <span class="countdown-lbl">Days</span>
+                            </div>
+                            <div class="countdown-box">
+                                <span class="countdown-val" id="countdown-hours">11</span>
+                                <span class="countdown-lbl">Hrs</span>
+                            </div>
+                            <div class="countdown-box">
+                                <span class="countdown-val" id="countdown-mins">42</span>
+                                <span class="countdown-lbl">Mins</span>
+                            </div>
+                            <div class="countdown-box">
+                                <span class="countdown-val" id="countdown-secs">19</span>
+                                <span class="countdown-lbl">Secs</span>
+                            </div>
+                        </div>
+                        
+                        <hr class="my-4 rgba-white-1">
+                        
+                        <ul class="list-unstyled mb-0" id="hero-promo-bullet-list">
+                            <li class="d-flex align-items-center mb-3 text-lavender small">
+                                <i class="fa-solid fa-circle-check text-accent-mint me-3"></i>
+                                <span>Co-certified by IIT-partner student clubs</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-3 text-lavender small">
+                                <i class="fa-solid fa-circle-check text-accent-mint me-3"></i>
+                                <span>100% Practical portfolio projects</span>
+                            </li>
+                            <li class="d-flex align-items-center text-lavender small">
+                                <i class="fa-solid fa-circle-check text-accent-mint me-3"></i>
+                                <span>Live Q&amp;A sessions with IIT founders</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         PLATFORM STATISTICS
+         ========================================== -->
+    <section class="py-5" id="stats">
+        <div class="container">
+            <div class="glass-card py-4" id="stats-bar-card">
+                <div class="row g-4 text-center">
+                    <div class="col-6 col-md-3">
+                        <div class="stat-card" id="stat-students">
+                            <div class="stat-num" id="stat-num-students">15,000+</div>
+                            <div class="stat-desc">Trained Professionals</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-card" id="stat-workshops">
+                            <div class="stat-num" id="stat-num-workshops">120+</div>
+                            <div class="stat-desc">Workshops Completed</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-card" id="stat-rating">
+                            <div class="stat-num" id="stat-num-rating">4.8/5</div>
+                            <div class="stat-desc">Feedback Rating</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="stat-card" id="stat-alumni">
+                            <div class="stat-num" id="stat-num-alumni">100%</div>
+                            <div class="stat-desc">Practical Labs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         WHY US SECTION (PILLARS)
+         ========================================== -->
+    <section class="py-5" id="why-us">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h1 text-gradient" id="why-us-title">The Experiential Edge</h2>
+                <p class="text-muted max-width-600 mx-auto" id="why-us-subtitle">
+                    Why traditional theoretical platforms fail, and how Aylence's signature approach empowers real-world creators.
+                </p>
+            </div>
+            
+            <div class="row g-4" id="pillars-container-grid">
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card p-4 h-100" id="pillar-card-experts">
+                        <div class="feature-icon-wrapper" id="pillar-icon-experts">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h3 class="h5 mb-3" id="pillar-title-experts">IIT &amp; IIM Mentors</h3>
+                        <p class="small mb-0" id="pillar-desc-experts">
+                            No generic tutors. Learn direct workflows and actual industrial code structures from established tech professionals, IIT alumni, and founders.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card p-4 h-100" id="pillar-card-campus">
+                        <div class="feature-icon-wrapper" id="pillar-icon-campus">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <h3 class="h5 mb-3" id="pillar-title-campus">IIT Campuses</h3>
+                        <p class="small mb-0" id="pillar-desc-campus">
+                            Attend high-value physical workshops hosted inside elite campuses like IIT Delhi and IIT Bombay, gaining valuable networking opportunities.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card p-4 h-100" id="pillar-card-certificate">
+                        <div class="feature-icon-wrapper" id="pillar-icon-certificate">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <h3 class="h5 mb-3" id="pillar-title-certificate">Dual Accreditation</h3>
+                        <p class="small mb-0" id="pillar-desc-certificate">
+                            Earn a highly recognized verified training certificate co-accredited by student campus bodies and Edunautic Technologies LLP.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="glass-card p-4 h-100" id="pillar-card-practical">
+                        <div class="feature-icon-wrapper" id="pillar-icon-practical">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="h5 mb-3" id="pillar-title-practical">100% Practical Labs</h3>
+                        <p class="small mb-0" id="pillar-desc-practical">
+                            Ditch the static slideshows. Write live scripts, compile neural nets, execute prompts, and build actual working GitHub repos in every class.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         WORKSHOPS DIRECTORY (WITH TABS)
+         ========================================== -->
+    <section class="py-5" id="workshops">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h1 text-gradient" id="workshops-main-header">Our Certified Workshops</h2>
+                <p class="text-muted max-width-600 mx-auto" id="workshops-sub-header">
+                    Select a high-fidelity learning path. Get immersive, project-driven training with direct expert guidance.
+                </p>
+            </div>
+            
+            <!-- Dynamic Tab Filters -->
+            <div class="tab-filter-container" id="workshop-tab-filters">
+                <button class="filter-btn active" id="filter-all" onclick="filterWorkshops('all')">All Classes</button>
+                <button class="filter-btn" id="filter-python" onclick="filterWorkshops('python')">Python &amp; Data</button>
+                <button class="filter-btn" id="filter-ai" onclick="filterWorkshops('ai')">Generative AI &amp; LLMs</button>
+                <button class="filter-btn" id="filter-business" onclick="filterWorkshops('business')">Business &amp; Strategy</button>
+            </div>
+            
+            <!-- Workshops Card Grid -->
+            <div class="row g-4" id="workshops-cards-row">
+                
+                <!-- Workshop Card 1: Python -->
+                <div class="col-md-6 col-lg-4 workshop-card-item" data-category="python" id="workshop-python">
+                    <div class="glass-card workshop-card position-relative">
+                        <span class="workshop-badge">Co-Certified</span>
+                        <div class="workshop-banner-placeholder">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <div class="workshop-body">
+                            <div class="workshop-meta">
+                                <span><i class="fa-solid fa-clock"></i> 2 Days (Intensive)</span>
+                                <span><i class="fa-solid fa-laptop"></i> Live &amp; Online</span>
+                            </div>
+                            <h3 class="h5 workshop-title">Python for Professionals &amp; Data Engineering</h3>
+                            <p class="small text-muted flex-grow-1">Learn professional Python application structure. Extract, transform, and analyze datasets with high-performance Pandas scripts.</p>
+                            
+                            <ul class="workshop-bullets">
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Object-Oriented Programming (OOP)</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Pandas &amp; NumPy Data Pipelines</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>API Development &amp; Web Scraping</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>3 Portfolio Projects on GitHub</span></li>
+                            </ul>
+                            
+                            <div class="workshop-price-section">
+                                <div class="workshop-price">&#8377;999 <span>&#8377;2,999</span></div>
+                                <button class="btn btn-glow-primary btn-sm" onclick="openRegistrationModal('Python Masterclass')" id="btn-register-python">Book Slot</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Workshop Card 2: Generative AI -->
+                <div class="col-md-6 col-lg-4 workshop-card-item" data-category="ai" id="workshop-genai">
+                    <div class="glass-card workshop-card position-relative">
+                        <span class="workshop-badge">Campus &amp; Online</span>
+                        <div class="workshop-banner-placeholder">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div class="workshop-body">
+                            <div class="workshop-meta">
+                                <span><i class="fa-solid fa-clock"></i> 2 Days</span>
+                                <span><i class="fa-solid fa-building-columns"></i> IIT Delhi Campus</span>
+                            </div>
+                            <h3 class="h5 workshop-title">Generative AI &amp; LLM Application Design</h3>
+                            <p class="small text-muted flex-grow-1">Build, configure, and deploy actual smart autonomous agents. Integrate APIs, vector storage, and dynamic custom contexts.</p>
+                            
+                            <ul class="workshop-bullets">
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Advanced Prompt Engineering</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Retrieval-Augmented Gen (RAG)</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>LangChain &amp; OpenAI API Integrations</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Deploying Dynamic AI Chatbots</span></li>
+                            </ul>
+                            
+                            <div class="workshop-price-section">
+                                <div class="workshop-price">&#8377;1,499 <span>&#8377;3,999</span></div>
+                                <button class="btn btn-glow-primary btn-sm" onclick="openRegistrationModal('Generative AI Masterclass')" id="btn-register-genai">Book Slot</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Workshop Card 3: Digital Strategy -->
+                <div class="col-md-6 col-lg-4 workshop-card-item" data-category="business" id="workshop-marketing">
+                    <div class="glass-card workshop-card position-relative">
+                        <span class="workshop-badge">Certified</span>
+                        <div class="workshop-banner-placeholder">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div class="workshop-body">
+                            <div class="workshop-meta">
+                                <span><i class="fa-solid fa-clock"></i> 1 Day</span>
+                                <span><i class="fa-solid fa-laptop"></i> Hybrid/Live</span>
+                            </div>
+                            <h3 class="h5 workshop-title">AI-Driven Business Automation &amp; Marketing</h3>
+                            <p class="small text-muted flex-grow-1">Empower businesses using modern automation hacks, prompt workflows, and automated social media campaign strategies.</p>
+                            
+                            <ul class="workshop-bullets">
+                                <li><i class="fa-solid fa-circle-play"></i> <span>No-Code Automation Tools (Make/Zapier)</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>AI Copywriting &amp; Content Factories</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Traffic &amp; Conversion Ads Strategies</span></li>
+                                <li><i class="fa-solid fa-circle-play"></i> <span>Build automated workflow loops</span></li>
+                            </ul>
+                            
+                            <div class="workshop-price-section">
+                                <div class="workshop-price">&#8377;799 <span>&#8377;1,999</span></div>
+                                <button class="btn btn-glow-primary btn-sm" onclick="openRegistrationModal('Business Automation Masterclass')" id="btn-register-business">Book Slot</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         INTERACTIVE CODE SANDBOX SECTION
+         ========================================== -->
+    <section class="py-5" id="sandbox">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <div class="hero-tag" id="sandbox-badge"><i class="fa-solid fa-circle-nodes"></i> Try Live Playground</div>
+                    <h2 class="h1 text-gradient mb-3" id="sandbox-main-title">Experience the Immersive Learning Model.</h2>
+                    <p class="text-lavender mb-4" id="sandbox-desc">
+                        Our workshops aren't generic presentations. Every concept is accompanied by immediate live coding and execution testing. 
+                    </p>
+                    <p class="text-muted small mb-4" id="sandbox-instructions">
+                        <strong class="text-white">How to test:</strong> Select a script on the terminal sidebar (e.g., Python Data Analysis or GenAI RAG Chain), review the source code in the IDE editor window, and click <span class="text-accent-mint">"Run Script"</span> to experience real-time execution in our console sandbox!
+                    </p>
+                    <div class="d-flex align-items-center gap-3" id="sandbox-extra-features">
+                        <div class="text-center p-3 glass-card flex-fill">
+                            <i class="fa-solid fa-bolt text-accent-mint mb-2 fs-4"></i>
+                            <div class="small text-white fw-bold">Instant Compilation</div>
+                        </div>
+                        <div class="text-center p-3 glass-card flex-fill">
+                            <i class="fa-solid fa-code-compare text-accent-mint mb-2 fs-4"></i>
+                            <div class="small text-white fw-bold">Step-by-step Reasoning</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7">
+                    <!-- Advanced Visual IDE Shell -->
+                    <div class="glass-card terminal-sandbox" id="ide-terminal-container">
+                        
+                        <!-- Header bar -->
+                        <div class="terminal-header" id="ide-header">
+                            <div class="terminal-dots">
+                                <span class="terminal-dot close"></span>
+                                <span class="terminal-dot minimize"></span>
+                                <span class="terminal-dot maximize"></span>
+                            </div>
+                            <span class="terminal-title" id="terminal-filename-header">aylence_playground.py</span>
+                            <span class="badge bg-success-subtle text-success small" id="terminal-status-indicator">Connected</span>
+                        </div>
+                        
+                        <!-- Layout grids -->
+                        <div class="terminal-layout" id="ide-body-layout">
+                            
+                            <!-- Sidebar directory files -->
+                            <div class="terminal-sidebar" id="ide-sidebar">
+                                <span class="sidebar-title">Available Labs</span>
+                                <div class="sandbox-tabs" id="ide-lab-tabs">
+                                    <button class="sandbox-tab active" id="tab-python-script" onclick="selectSandboxTab('python')">
+                                        <i class="fa-brands fa-python"></i> 1_data_analytics.py
+                                    </button>
+                                    <button class="sandbox-tab" id="tab-genai-agent" onclick="selectSandboxTab('genai')">
+                                        <i class="fa-solid fa-robot"></i> 2_llm_rag_chain.py
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <!-- Main console view -->
+                            <div class="terminal-main" id="ide-main-panel">
+                                <!-- Code Editor view -->
+                                <div class="code-container" id="ide-editor-container">
+                                    <pre class="code-editor" id="code-content-window">
+<span class="code-comment"># 1_data_analytics.py - Analyze cohort data</span>
+<span class="code-keyword">import</span> pandas <span class="code-keyword">as</span> pd
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+
+data = {
+    <span class="code-string">"cohort"</span>: [<span class="code-string">"IIT-D"</span>, <span class="code-string">"IIT-B"</span>, <span class="code-string">"Online"</span>],
+    <span class="code-string">"learners"</span>: [420, 310, 1250],
+    <span class="code-string">"labs_done"</span>: [12, 12, 8]
+}
+df = pd.DataFrame(data)
+df[<span class="code-string">"total_submissions"</span>] = df[<span class="code-string">"learners"</span>] * df[<span class="code-string">"labs_done"</span>]
+
+<span class="code-func">print</span>(<span class="code-string">"--- Aylence Cohort Analysis ---"</span>)
+<span class="code-func">print</span>(df.to_string(index=<span class="code-keyword">False</span>))
+                                    </pre>
+                                </div>
+                                
+                                <!-- Control panel bar -->
+                                <div class="terminal-controls" id="ide-controls-bar">
+                                    <span class="terminal-hint" id="ide-hints"><i class="fa-solid fa-terminal me-1"></i> Interactive Console</span>
+                                    <div class="d-flex gap-2">
+                                        <button class="btn btn-sm btn-outline-secondary text-white" id="btn-clear-console" onclick="clearConsole()">Clear</button>
+                                        <button class="btn btn-sm btn-glow-primary py-1 px-3" id="btn-run-code" onclick="runSandboxCode()">Run Script <i class="fa-solid fa-play ms-1"></i></button>
+                                    </div>
+                                </div>
+                                
+                                <!-- Output console terminal -->
+                                <div class="console-container" id="ide-console-container">
+                                    <div class="console-line system" id="console-welcome">Aylence Node Playground initialized. Ready to compile.</div>
+                                    <div id="console-output"></div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FAQ SECTION
+         ========================================== -->
+    <section class="py-5" id="faqs">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h1 text-gradient" id="faqs-title">Frequently Asked Questions</h2>
+                <p class="text-muted max-width-600 mx-auto" id="faqs-subtitle">
+                    Clear answers to questions regarding our learning formats, credentials, and curriculum.
+                </p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion faq-accordion" id="accordionFAQs">
+                        
+                        <!-- FAQ item 1 -->
+                        <div class="accordion-item" id="faq-item-1">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne" id="faq-btn-1">
+                                    What is Aylence?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionFAQs">
+                                <div class="accordion-body" id="faq-content-1">
+                                    Aylence is an experiential learning platform that connects participants with industry experts, IIT and IIM alumni, startup founders, and top professionals from leading institutions. Through practical, hands-on workshops, Aylence empowers learners with real-world skills and insights that go beyond traditional education.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ item 2 -->
+                        <div class="accordion-item" id="faq-item-2">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo" id="faq-btn-2">
+                                    Who can attend Aylence Workshops?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionFAQs">
+                                <div class="accordion-body" id="faq-content-2">
+                                    Anyone with a curiosity to learn and grow. Whether you're a student, recent graduate, working professional, or aspiring entrepreneur, our workshops are designed to deliver value to learners at all levels.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ item 3 -->
+                        <div class="accordion-item" id="faq-item-3">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree" id="faq-btn-3">
+                                    What makes Aylence different from other learning platforms?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionFAQs">
+                                <div class="accordion-body" id="faq-content-3">
+                                    Unlike traditional online courses, Aylence brings you direct interaction with real industry leaders. Our workshops focus on hands-on experience, live problem-solving, and practical takeaways you can apply immediately.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ item 4 -->
+                        <div class="accordion-item" id="faq-item-4">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour" id="faq-btn-4">
+                                    Are the workshops conducted Online or Offline?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionFAQs">
+                                <div class="accordion-body" id="faq-content-4">
+                                    We offer both online and offline formats. You can join virtually from anywhere in the world, or attend select in-person events at elite campuses (e.g. IIT campuses) for deeper interaction and networking opportunities.
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION & FORM
+         ========================================== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="glass-card p-5" id="contact-wrapper-card">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <h2 class="h1 text-gradient mb-3" id="contact-title">Let's Connect</h2>
+                        <p class="text-muted mb-5" id="contact-sub">Have custom requirements for your university student body or corporate team? Let us know, and our training lead will structure a program for you.</p>
+                        
+                        <ul class="contact-info-list" id="contact-info-list-group">
+                            <li class="contact-info-item" id="contact-info-email">
+                                <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <div class="small text-white fw-bold">General Support</div>
+                                    <a href="mailto:contact@aylence.com" class="text-muted small text-decoration-none">contact@aylence.com</a>
+                                </div>
+                            </li>
+                            <li class="contact-info-item" id="contact-info-entity">
+                                <div class="contact-info-icon"><i class="fa-solid fa-briefcase"></i></div>
+                                <div>
+                                    <div class="small text-white fw-bold">Parent Entity</div>
+                                    <span class="text-muted small">Edunautic Technologies LLP</span>
+                                </div>
+                            </li>
+                            <li class="contact-info-item" id="contact-info-hours">
+                                <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <div class="small text-white fw-bold">Inquiry Hours</div>
+                                    <span class="text-muted small">Monday - Saturday (10:00 AM - 7:00 PM)</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-lg-7">
+                        <form id="contact-form" onsubmit="handleContactSubmit(event)" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contact-name" class="form-label text-white small fw-bold">Your Name</label>
+                                    <input type="text" class="form-control" id="contact-name" placeholder="John Doe" required autocomplete="name">
+                                    <div class="invalid-feedback" id="invalid-feedback-name">Please enter your name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contact-email" class="form-label text-white small fw-bold">Email Address</label>
+                                    <input type="email" class="form-control" id="contact-email" placeholder="john@example.com" required autocomplete="email">
+                                    <div class="invalid-feedback" id="invalid-feedback-email">Please provide a valid email.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contact-subject" class="form-label text-white small fw-bold">Inquiry Subject</label>
+                                    <input type="text" class="form-control" id="contact-subject" placeholder="e.g. Bulk College Registrations" required>
+                                    <div class="invalid-feedback" id="invalid-feedback-subject">Please provide a subject.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contact-message" class="form-label text-white small fw-bold">Message Details</label>
+                                    <textarea class="form-control" id="contact-message" rows="4" placeholder="How can our workshop mentors help you..." required></textarea>
+                                    <div class="invalid-feedback" id="invalid-feedback-message">Please write your inquiry details.</div>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-glow-primary w-100" id="contact-submit">
+                                        Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="custom-footer" id="main-footer">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-md-4">
+                    <a class="navbar-brand mb-3" href="#" id="footer-logo">
+                        <i class="fa-solid fa-graduation-cap text-accent-mint"></i>
+                        Aylence<span>.</span>
+                    </a>
+                    <p class="small text-muted mt-2" id="footer-desc">
+                        Empowering learners through expert-led workshops, live cohort mentorship, and real-world portfolio building.
+                    </p>
+                    <div class="mt-4" id="footer-social-wrapper">
+                        <a href="https://www.instagram.com/ay_lence/" target="_blank" rel="noopener" class="footer-social-link" id="social-link-instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/aylence1" target="_blank" rel="noopener" class="footer-social-link" id="social-link-facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.linkedin.com/company/aylence/" target="_blank" rel="noopener" class="footer-social-link" id="social-link-linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-6 col-md-2">
+                    <h4 class="h6 text-white mb-3" id="footer-hdr-links">Quick Links</h4>
+                    <ul class="footer-links" id="footer-list-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#why-us">About Us</a></li>
+                        <li><a href="#workshops">Workshops</a></li>
+                        <li><a href="#sandbox">Terminal Sandbox</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-6 col-md-2">
+                    <h4 class="h6 text-white mb-3" id="footer-hdr-policies">Policies</h4>
+                    <ul class="footer-links" id="footer-list-policies">
+                        <li><a href="#" onclick="return alert('Demo Policy Link')">Privacy Policy</a></li>
+                        <li><a href="#" onclick="return alert('Demo Policy Link')">Disclaimer Policy</a></li>
+                        <li><a href="#" onclick="return alert('Demo Policy Link')">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h4 class="h6 text-white mb-3" id="footer-hdr-newsletter">Stay Updated</h4>
+                    <p class="small text-muted mb-3" id="footer-newsletter-text">Subscribe to receive announcements on new coding camps, free hackathons, and cohort schedules.</p>
+                    <form class="d-flex gap-2" id="footer-newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!')">
+                        <input type="email" class="form-control form-control-sm py-2" placeholder="Your email..." required id="footer-newsletter-input">
+                        <button class="btn btn-glow-primary btn-sm px-3" type="submit" id="footer-newsletter-submit">Join</button>
+                    </form>
+                </div>
+            </div>
+            
+            <hr class="rgba-white-1 my-4">
+            
+            <div class="d-flex flex-wrap justify-content-between align-items-center small text-muted" id="footer-copy-wrapper">
+                <span id="footer-copyright">© 2026 Aylence. All rights reserved.</span>
+                <span id="footer-parent-org">Powered by Edunautic Technologies LLP</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         FULLY FUNCTIONAL PERSISTENT AI CHATBOT
+         ========================================== -->
+    <div id="aylence-chatbot-wrapper">
+        <!-- Pulse ring toggle button -->
+        <button class="chat-toggle-btn" id="chatbot-toggle" aria-label="Open AI Assistant" onclick="toggleChatbot()">
+            <i class="fa-solid fa-comment" id="chatbot-icon-open"></i>
+            <i class="fa-solid fa-xmark d-none" id="chatbot-icon-close"></i>
+            <span class="pulse-ring-out"></span>
+        </button>
+        
+        <!-- Expanded chat panel -->
+        <div class="chat-popup" id="chatbot-popup">
+            
+            <!-- Panel Header -->
+            <div class="chat-popup-header" id="chatbot-header">
+                <div class="chat-bot-info">
+                    <div class="bot-avatar" id="chatbot-avatar-element">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div>
+                        <div class="bot-name">Aylence AI</div>
+                        <div class="bot-status">Active Support</div>
+                    </div>
+                </div>
+                <button class="chat-close-btn" id="chatbot-close" onclick="toggleChatbot()" aria-label="Close Chat">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <!-- Message board -->
+            <div class="chat-messages" id="chatbot-messages-box">
+                <!-- Welcome messages injected by Javascript -->
+            </div>
+            
+            <!-- Quick horizontal options -->
+            <div class="chat-quick-replies" id="chatbot-quick-replies">
+                <button class="quick-reply-btn" id="chat-suggest-python" onclick="sendQuickReply('Python Workshop Details')">Python Course</button>
+                <button class="quick-reply-btn" id="chat-suggest-ai" onclick="sendQuickReply('Generative AI Workshop Details')">GenAI Course</button>
+                <button class="quick-reply-btn" id="chat-suggest-cert" onclick="sendQuickReply('Is it Certified?')">Certificates</button>
+                <button class="quick-reply-btn" id="chat-suggest-callback" onclick="sendQuickReply('Request a Callback')">Register Callback</button>
+            </div>
+            
+            <!-- Input text form -->
+            <form class="chat-input-form" id="chatbot-form" onsubmit="handleChatSubmit(event)">
+                <div class="chat-input-group">
+                    <input type="text" class="chat-input-field" id="chatbot-input" placeholder="Ask me anything about workshops..." maxlength="300" required autocomplete="off">
+                    <button type="submit" class="chat-send-btn" id="chatbot-send" aria-label="Send Message">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         REGISTRATION MODAL
+         ========================================== -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="registerModalLabel">Register for Workshop</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" id="modal-close-btn-header"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="modal-registration-form" onsubmit="handleModalRegister(event)" novalidate>
+                        <div class="mb-3">
+                            <label for="modal-selected-course" class="form-label small fw-bold">Selected Program</label>
+                            <select class="form-select form-control" id="modal-selected-course" required>
+                                <option value="Python Masterclass">Python for Professionals &amp; Data Engineering (&#8377;999)</option>
+                                <option value="Generative AI Masterclass" selected>Generative AI &amp; LLM Application Design (&#8377;1,499)</option>
+                                <option value="Business Automation Masterclass">AI-Driven Business Automation &amp; Marketing (&#8377;799)</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="modal-register-name" class="form-label small fw-bold">Full Name</label>
+                            <input type="text" class="form-control" id="modal-register-name" placeholder="John Doe" required autocomplete="name">
+                            <div class="invalid-feedback">Please enter your full name.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="modal-register-email" class="form-label small fw-bold">Email Address</label>
+                            <input type="email" class="form-control" id="modal-register-email" placeholder="john@example.com" required autocomplete="email">
+                            <div class="invalid-feedback">Please provide a valid email.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="modal-register-phone" class="form-label small fw-bold">WhatsApp Contact Number</label>
+                            <input type="tel" class="form-control" id="modal-register-phone" placeholder="9876543210" required autocomplete="tel">
+                            <div class="invalid-feedback">Please enter a valid phone number.</div>
+                        </div>
+                        <button type="submit" class="btn btn-glow-primary w-100 mt-3" id="modal-register-submit">
+                            Confirm Registration <i class="fa-solid fa-circle-check ms-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         SUCCESS TOAST / MODAL WINDOW
+         ========================================== -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center p-4">
+                <div class="modal-body">
+                    <div class="text-accent-mint mb-4" id="success-icon-wrapper" style="font-size: 4rem;">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <h3 class="h4 text-white mb-2" id="success-modal-title">Registration Successful!</h3>
+                    <p class="text-muted small mb-4" id="success-modal-body">Thank you for registering. A confirmation link and course prep-kit have been dispatched to your email address. Our cohort manager will get in touch on WhatsApp shortly.</p>
+                    <button type="button" class="btn btn-glow-primary px-5" data-bs-dismiss="modal" id="success-modal-done-btn">Got it</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS (Includes Popper) CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom Application Javascript -->
+    <script src="script.js"></script>
+</body>
+</html>
